@@ -31,3 +31,8 @@ footer{font-size:.88rem}
 
 .button.zalo{border-color:#005ac7;color:#005ac7}
 .button.zalo:hover{background:#005ac7;color:#fff}
+
+.copy-phone{background:transparent;font:inherit;font-weight:800;cursor:pointer}
+.copy-phone[hidden]{display:none}
+.copy-status{margin:0}
+.copy-status:not(:empty){margin-top:8px}
