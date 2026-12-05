@@ -1,0 +1,33 @@
+:root{color-scheme:light;--ink:#351d12;--paper:#fff8e7;--red:#912f1b;--gold:#ffc45f;--line:#e8d6b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid #216b45;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap,footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:18px}
+.brand{font-weight:900;text-decoration:none}
+nav{display:flex;gap:18px}
+nav a{font-weight:650;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,6vw,85px);align-items:center;padding-block:clamp(38px,7vw,100px)}
+.kicker{font-size:.9rem;font-weight:800;color:var(--red);letter-spacing:.11em;text-transform:uppercase;margin:0 0 12px}
+h1,h2{font-family:Georgia,serif;line-height:1.05;margin:0;letter-spacing:-.035em}
+h1{font-size:clamp(3rem,7.5vw,7rem)}
+h1 span{display:block;color:var(--red)}
+h2{font-size:clamp(2rem,4vw,3.6rem)}
+.intro{font-size:1.12rem;max-width:38ch;margin-block:24px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border:1px solid var(--red);border-radius:7px;text-decoration:none;font-weight:800;color:var(--red)}
+.primary{background:var(--red);color:#fff}
+.button:hover{background:var(--gold);color:var(--ink)}
+.poster{margin:0;display:grid;place-items:center;position:relative;overflow:hidden;min-height:365px;background:repeating-linear-gradient(135deg,#ffce77 0 14px,#ffd98c 14px 28px);border:1px solid #dfa953;border-radius:46% 46% 14px 14px;padding:32px}
+.poster img{display:block;width:min(100%,285px);height:auto;border-radius:12px;box-shadow:0 12px 34px #632f1633}
+.visit{background:#f7e8cb;border-block:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-block:42px}
+address{font-style:normal}
+address p{margin:0 0 12px}
+footer{font-size:.88rem}
+@media(max-width:640px){.hero,.visit .wrap{grid-template-columns:1fr}.poster{min-height:0;padding:25px}.poster img{width:min(100%,220px)}header .wrap{padding-block:12px}}
+
+.button.zalo{border-color:#005ac7;color:#005ac7}
+.button.zalo:hover{background:#005ac7;color:#fff}
